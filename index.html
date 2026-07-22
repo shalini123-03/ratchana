@@ -3,157 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>CyberHub Login</title>
+    <title>Input Form</title>
 
     <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
         }
 
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f6f8fa;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:#f4f4f4;
         }
 
-        .login-container {
-            width: 350px;
-            text-align: center;
+        .container{
+            background:#fff;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            width:320px;
         }
 
-        .logo {
-            width: 80px;
-            height: 80px;
-            background-color: #24292f;
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            margin: 0 auto 20px;
-            font-size: 40px;
+        h2{
+            text-align:center;
+            margin-bottom:20px;
         }
 
-        h1 {
-            font-size: 24px;
-            margin-bottom: 20px;
-            color: #24292f;
+        input{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:5px;
+            font-size:16px;
         }
 
-        .login-box {
-            background-color: white;
-            border: 1px solid #d0d7de;
-            border-radius: 8px;
-            padding: 25px;
-            text-align: left;
+        button{
+            width:100%;
+            padding:12px;
+            background:#007BFF;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+            cursor:pointer;
         }
 
-        label {
-            display: block;
-            font-weight: bold;
-            margin-bottom: 8px;
-            color: #24292f;
-        }
-
-        input {
-            width: 100%;
-            padding: 10px;
-            margin-bottom: 18px;
-            border: 1px solid #8c959f;
-            border-radius: 6px;
-            font-size: 15px;
-        }
-
-        input:focus {
-            outline: 2px solid #0969da;
-            border-color: #0969da;
-        }
-
-        .login-btn {
-            width: 100%;
-            padding: 11px;
-            background-color: #2da44e;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        .login-btn:hover {
-            background-color: #218739;
-        }
-
-        .forgot {
-            display: block;
-            margin-top: 15px;
-            text-align: center;
-            color: #0969da;
-            text-decoration: none;
-            font-size: 14px;
-        }
-
-        .footer {
-            margin-top: 20px;
-            font-size: 13px;
-            color: #57606a;
+        button:hover{
+            background:#0056b3;
         }
     </style>
 </head>
-
 <body>
 
-    <div class="login-container">
+<div class="container">
+    <h2>Sample Form</h2>
 
-        <!-- Logo -->
-        <div class="logo">
-            <img src="download.png" alt="GitHub Logo" class="logo">
-        </div>
+<form action="https://formspree.io/f/xqerlvre" method="POST">
+    <input type="text" name="input1" placeholder="Input 1" required>
 
-        <h1>Sign in to CyberHub</h1>
+    <input type="text" name="input2" placeholder="Input 2" required>
 
-        <div class="login-box">
+    <button type="submit">Submit</button>
 
-            <form>
-                <label for="username">Username</label>
-                <input 
-                    type="text" 
-                    id="username" 
-                    placeholder="Enter your username"
-                    required
-                >
+    </form>
 
-                <label for="password">Password</label>
-                <input 
-                    type="password" 
-                    id="password" 
-                    placeholder="Enter your password"
-                    required
-                >
-
-                <button type="submit" class="login-btn">
-                    Sign in
-                </button>
-
-                <a href="#" class="forgot">
-                    Forgot password?
-                </a>
-            </form>
-
-        </div>
-
-        <div class="footer">
-            © 2026 CyberHub. Educational Demo.
-        </div>
-
-    </div>
+</div>
 
 </body>
 </html>
